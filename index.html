@@ -2,9 +2,37 @@
 <html lang="ru">
     <head>
         <meta charset="UTF-8">
-        <title>Заголовок страницы</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Dopamine Fitness — совместный дневник тренировок для тренеров и их клиентов.">
+        <title>Dopamine Fitness — дневник тренировок</title>
     </head>
     <body>
-        <!-- Содержимое страницы -->
+        <header class="site-header">
+            <div class="container header-content">
+                <span class="brand">Dopamine Fitness</span>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="hero" aria-labelledby="hero-title">
+                <h1 id="hero-title">Дневник тренировок для тренера и клиента</h1>
+                <p>План занятий, результаты и история тренировок в одном месте. Тренер ведёт дневник, а клиент может открыть его и посмотреть свой прогресс.</p>
+                <a class="button" href="#how-it-works">Посмотреть, как это работает</a>
+            </section>
+
+            <section id="how-it-works" class="how-it-works" aria-labelledby="how-it-works-title">
+                <h2 id="how-it-works-title">Как это работает</h2>
+                <div class="roles">
+                    <article class="role">
+                        <h3>Тренер</h3>
+                        <p>Готовит тренировку и записывает результаты занятия в общий дневник.</p>
+                    </article>
+                    <article class="role">
+                        <h3>Клиент</h3>
+                        <p>Открывает план, возвращается к прошлым тренировкам и следит за прогрессом.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
     </body>
 </html>
