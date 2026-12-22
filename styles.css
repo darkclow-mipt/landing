@@ -310,6 +310,7 @@ a:focus-visible {
 }
 
 .content {
+    padding-top: clamp(2rem, 4vw, 3rem);
     color-scheme: light;
     color: var(--ink);
     display: flow-root;
@@ -317,34 +318,102 @@ a:focus-visible {
 
 main { background: #f5f2ee; }
 
-.how-it-works {
-    padding-block: clamp(2.5rem, 6vw, 4.5rem) 1.5rem;
-    scroll-margin-top: 1rem;
+.audience {
+    padding-block: clamp(2.75rem, 6vw, 5rem);
+    background: #141313;
 }
 
-.how-it-works h2 {
-    margin: 0 0 1rem;
-    font-size: clamp(1.6rem, 4vw, 2.35rem);
+.audience h2 {
+    margin: 0 0 clamp(1.5rem, 4vw, 3rem);
+    font-size: clamp(1.9rem, 4vw, 2.85rem);
     line-height: 1.15;
+    letter-spacing: -.035em;
+    text-align: center;
 }
 
 .roles {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+    gap: clamp(1rem, 3vw, 1.75rem);
 }
 
-.role, .trust {
+.role {
+    --role-accent: var(--orange);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #37312e;
+    border-radius: 1.35rem;
+    background: #1b1918;
+}
+
+.role-athlete { --role-accent: #38ce9c; }
+
+.role-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.83;
+    object-fit: cover;
+    object-position: center 42%;
+}
+
+.role-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: clamp(1.25rem, 3vw, 2.2rem);
+}
+
+.role h3 {
+    margin: 0;
+    font-size: clamp(1.25rem, 2.3vw, 1.65rem);
+    line-height: 1.25;
+}
+
+.role p, .role-features { color: var(--muted-on-dark); }
+
+.role p { margin: .9rem 0 0; }
+
+.role-features {
+    display: grid;
+    gap: .55rem;
+    padding: 0;
+    margin: 1.35rem 0 1.75rem;
+    list-style: none;
+}
+
+.role-features li {
+    position: relative;
+    padding-inline-start: 1.55rem;
+}
+
+.role-features li::before {
+    content: "";
+    position: absolute;
+    top: .39em;
+    inset-inline-start: .08rem;
+    width: .56em;
+    height: .3em;
+    border-bottom: 2px solid var(--role-accent);
+    border-left: 2px solid var(--role-accent);
+    transform: rotate(-45deg);
+}
+
+.role .button { margin-top: auto; }
+.role-athlete .button { background: var(--role-accent); }
+.role-athlete .button:hover { background: #68e2b9; }
+
+.trust {
     padding: clamp(1.2rem, 3vw, 1.8rem);
     border: 1px solid #e6ddd6;
     border-radius: 1rem;
     background: var(--paper);
 }
 
-.role h3, .trust h2 { margin: 0; }
-.trust h2 { line-height: 1.2; }
+.trust h2 { margin: 0; line-height: 1.2; }
 
-.role p, .trust p {
+.trust p {
     margin: .55rem 0 0;
     color: var(--muted);
 }
