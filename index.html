@@ -15,6 +15,7 @@
                 <nav aria-label="Навигация по странице">
                     <a href="#top">Главная</a>
                     <a href="#how-it-works">Для кого</a>
+                    <a href="#features">Возможности</a>
                 </nav>
                 <a class="button header-button" href="https://app.dopafit.ru/">Открыть приложение</a>
             </div>
@@ -120,6 +121,100 @@
                                 <a class="button" href="https://app.dopafit.ru/">Начать тренироваться</a>
                             </div>
                         </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features" id="features" aria-labelledby="features-title">
+                <div class="container">
+                    <h2 id="features-title">Всё, что нужно для тренировок</h2>
+                    <p class="features-intro">Дневник, программы и прогресс в одном приложении.</p>
+
+                    <div class="feature-browser">
+                        <fieldset class="feature-picker">
+                            <legend class="visually-hidden">Чьи возможности показать</legend>
+                            <div class="feature-choices">
+                                <input class="visually-hidden" type="radio" name="feature-role" id="feature-athlete" aria-controls="features-athlete" checked>
+                                <label class="feature-choice feature-choice--athlete" for="feature-athlete">
+                                    <span class="feature-choice-title">Тренирующийся</span>
+                                    <span class="feature-choice-topics">Дневник · Замеры · Прогресс · Программы</span>
+                                    <span class="feature-choice-selected" aria-hidden="true">Выбрано</span>
+                                </label>
+                                <input class="visually-hidden" type="radio" name="feature-role" id="feature-trainer" aria-controls="features-trainer">
+                                <label class="feature-choice feature-choice--trainer" for="feature-trainer">
+                                    <span class="feature-choice-title">Тренер</span>
+                                    <span class="feature-choice-topics">Клиенты · Программы · Результаты</span>
+                                    <span class="feature-choice-selected" aria-hidden="true">Выбрано</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="feature-panel" id="features-athlete">
+                            <div class="feature-list" role="group" aria-label="Возможности: тренирующийся">
+                                <details name="features-athlete" open>
+                                    <summary>Дневник тренировок</summary>
+                                    <p>Записывайте упражнения, подходы, вес и повторения. Перед следующим занятием можно открыть историю и посмотреть, какую нагрузку вы использовали.</p>
+                                </details>
+                                <details name="features-athlete">
+                                    <summary>Замеры и фото прогресса</summary>
+                                    <p>Сохраняйте замеры тела и фотографии по датам, чтобы сравнивать изменения со временем.</p>
+                                </details>
+                                <details name="features-athlete">
+                                    <summary>Графики прогресса</summary>
+                                    <p>Смотрите, как меняются рабочие веса и замеры от занятия к занятию.</p>
+                                </details>
+                                <details name="features-athlete">
+                                    <summary>Готовые программы</summary>
+                                    <p>Выберите готовую программу и используйте её как план для самостоятельных занятий.</p>
+                                </details>
+                                <details name="features-athlete">
+                                    <summary>Календарь тренировок</summary>
+                                    <p>Планируйте занятия и смотрите, какие тренировки уже записаны, а какие ещё впереди.</p>
+                                </details>
+                            </div>
+
+                            <figure class="feature-visual" aria-hidden="true">
+                                <img src="images/strength-training.webp" alt="" width="1200" height="800" loading="lazy" decoding="async">
+                                <figcaption class="feature-note">
+                                    <span>Дневник тренировок</span>
+                                    <span>Замеры и фото прогресса</span>
+                                    <span>Графики прогресса</span>
+                                    <span>Готовые программы</span>
+                                    <span>Календарь тренировок</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <div class="feature-panel" id="features-trainer">
+                            <div class="feature-list" role="group" aria-label="Возможности: тренер">
+                                <details name="features-trainer" open>
+                                    <summary>Клиентская база</summary>
+                                    <p>Добавляйте клиентов и открывайте их программы, тренировки и замеры в одном кабинете.</p>
+                                </details>
+                                <details name="features-trainer">
+                                    <summary>Индивидуальные программы</summary>
+                                    <p>Составляйте планы под цели клиента и назначайте тренировки прямо в DopaFit.</p>
+                                </details>
+                                <details name="features-trainer">
+                                    <summary>Прогресс и замеры клиентов</summary>
+                                    <p>Сравнивайте предыдущие результаты клиента, чтобы корректировать нагрузку и подбирать упражнения.</p>
+                                </details>
+                                <details name="features-trainer">
+                                    <summary>Выполнение программ</summary>
+                                    <p>Отмечайте выполненные тренировки, чтобы видеть, какие занятия уже прошли и что запланировано дальше.</p>
+                                </details>
+                            </div>
+
+                            <figure class="feature-visual" aria-hidden="true">
+                                <img src="images/personal-training.webp" alt="" width="1200" height="667" loading="lazy" decoding="async">
+                                <figcaption class="feature-note">
+                                    <span>Клиентская база</span>
+                                    <span>Индивидуальные программы</span>
+                                    <span>Прогресс и замеры клиентов</span>
+                                    <span>Выполнение программ</span>
+                                </figcaption>
+                            </figure>
+                        </div>
                     </div>
                 </div>
             </section>

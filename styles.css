@@ -435,6 +435,248 @@ main { background: #f5f2ee; }
 
 .app-cta h2 { margin: 0 0 1rem; line-height: 1.2; }
 
+.features {
+    padding-block: clamp(2.75rem, 6vw, 5rem);
+    background: var(--dark);
+}
+
+.features h2 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -.04em;
+}
+
+.features-intro {
+    margin: .85rem 0 clamp(1.5rem, 4vw, 2.75rem);
+    color: var(--muted-on-dark);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.feature-picker {
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+.feature-choices {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: clamp(.6rem, 2vw, 1.25rem);
+}
+
+.feature-choices:has(#feature-trainer:checked) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+}
+
+.feature-choice {
+    --shade: linear-gradient(100deg, #100e0ded, #100e0d70);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: clamp(9rem, 19vw, 13rem);
+    padding: clamp(1rem, 3vw, 1.9rem);
+    border: 1px solid #392e27;
+    border-radius: 1.25rem;
+    background: var(--shade), var(--feature-photo) center 40% / cover;
+    cursor: pointer;
+}
+
+.feature-choice--athlete { --feature-photo: url("images/strength-training.webp"); }
+.feature-choice--trainer { --feature-photo: url("images/personal-training.webp"); }
+
+.feature-choices input:checked + .feature-choice {
+    --shade: linear-gradient(95deg, #793c17f5, #9f471d99);
+    border-color: #e78347;
+}
+
+.feature-choice:hover { border-color: var(--orange); }
+
+.feature-choices input:focus-visible + .feature-choice {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.feature-choice-title {
+    font-size: clamp(1.05rem, 2.5vw, 1.65rem);
+    font-weight: 780;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.feature-choice-topics {
+    margin-top: .35rem;
+    color: #f0dfd4;
+    font-size: .9rem;
+}
+
+.feature-choice-selected {
+    display: none;
+    padding: .2rem .65rem;
+    margin-top: auto;
+    border-radius: 2rem;
+    color: #fff;
+    background: #100e0da3;
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.feature-choices input:checked + label .feature-choice-selected { display: block; }
+
+.feature-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: start;
+    gap: clamp(1rem, 3vw, 2rem);
+    margin-top: clamp(1.4rem, 4vw, 3rem);
+}
+
+.feature-browser:has(#feature-athlete:checked) #features-trainer,
+.feature-browser:has(#feature-trainer:checked) #features-athlete {
+    display: none;
+}
+
+.feature-list {
+    display: grid;
+    gap: .45rem;
+}
+
+.feature-list details {
+    border-left: 2px solid #342a24;
+    border-radius: 0 .8rem .8rem 0;
+}
+
+.feature-list details[open] {
+    border-color: var(--orange);
+    background: #211610;
+}
+
+.feature-list summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .8rem;
+    min-height: 3.2rem;
+    padding: .9rem clamp(.8rem, 3vw, 1.45rem);
+    color: var(--muted-on-dark);
+    font-weight: 680;
+    cursor: pointer;
+    list-style: none;
+}
+
+.feature-list summary::-webkit-details-marker { display: none; }
+
+.feature-list summary::after {
+    content: "";
+    flex: none;
+    width: .44rem;
+    height: .44rem;
+    border-right: 2px solid var(--orange);
+    border-bottom: 2px solid var(--orange);
+    transform: translateY(-.1rem) rotate(45deg);
+}
+
+.feature-list details[open] summary::after { transform: translateY(.15rem) rotate(225deg); }
+
+.feature-list details[open] summary,
+.feature-list summary:hover { color: #fff; }
+
+.feature-list summary:focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 2px;
+}
+
+.feature-list details p {
+    margin: 0;
+    padding: 0 clamp(.8rem, 3vw, 1.45rem) 1rem;
+    color: var(--muted-on-dark);
+}
+
+.feature-visual {
+    position: relative;
+    min-height: 17rem;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid #392e27;
+    border-radius: 1.25rem;
+    background: #1b1715;
+    aspect-ratio: 1.32;
+}
+
+.feature-visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 48%, #100e0dd6);
+}
+
+.feature-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 38%;
+    filter: grayscale(1);
+}
+
+.feature-note {
+    position: absolute;
+    z-index: 1;
+    inset-inline: clamp(.75rem, 3vw, 1.4rem);
+    bottom: clamp(.75rem, 3vw, 1.4rem);
+}
+
+.feature-note span {
+    display: none;
+    width: fit-content;
+    padding: .4rem .8rem;
+    border-radius: 2rem;
+    color: var(--dark);
+    background: var(--orange);
+    font-size: .85rem;
+    font-weight: 750;
+}
+
+.feature-list:has(details:nth-child(1)[open]) + .feature-visual .feature-note span:nth-child(1),
+.feature-list:has(details:nth-child(2)[open]) + .feature-visual .feature-note span:nth-child(2),
+.feature-list:has(details:nth-child(3)[open]) + .feature-visual .feature-note span:nth-child(3),
+.feature-list:has(details:nth-child(4)[open]) + .feature-visual .feature-note span:nth-child(4),
+.feature-list:has(details:nth-child(5)[open]) + .feature-visual .feature-note span:nth-child(5) {
+    display: block;
+}
+
+@media (max-width: 42rem) {
+    .feature-choices, .feature-choices:has(#feature-trainer:checked) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .feature-choice {
+        gap: .35rem;
+        padding: .8rem;
+        border-radius: .9rem;
+    }
+
+    .feature-choice-title { font-size: clamp(.85rem, 3.8vw, 1.05rem); }
+    .feature-choice-topics { font-size: .8rem; }
+    .feature-panel { grid-template-columns: 1fr; }
+    .feature-visual { min-height: 0; aspect-ratio: 1.4; }
+}
+
+@media (max-width: 22rem) {
+    .feature-choices, .feature-choices:has(#feature-trainer:checked) { grid-template-columns: 1fr; }
+    .feature-choice { min-height: 7rem; }
+}
+
 @media (max-width: 53rem) {
     .hero-layout { grid-template-columns: 1fr; gap: 2.5rem; }
     .hero h1 { font-size: clamp(2.5rem, 8vw, 4.35rem); }
