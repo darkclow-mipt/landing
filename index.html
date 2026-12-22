@@ -3,48 +3,114 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="theme-color" content="#111214">
-        <meta name="description" content="Dopamine Fitness — совместный дневник тренировок для тренеров и их клиентов.">
-        <title>Dopamine Fitness — дневник тренировок</title>
+        <meta name="theme-color" content="#100e0d">
+        <meta name="description" content="DopaFit — совместный дневник тренировок для тренеров и их клиентов.">
+        <title>DopaFit — дневник тренировок</title>
         <link rel="stylesheet" href="styles.css">
     </head>
-    <body>
+    <body id="top">
         <header class="site-header">
             <div class="container header-content">
-                <span class="brand">Dopamine Fitness</span>
+                <a class="brand" href="#top" aria-label="DopaFit, главная"><span class="brand-mark" aria-hidden="true"></span>Dopa<span>Fit</span></a>
+                <nav aria-label="Навигация по странице">
+                    <a href="#top">Главная</a>
+                    <a href="#how-it-works">Как это работает</a>
+                </nav>
+                <a class="button header-button" href="https://app.dopafit.ru/">Открыть приложение</a>
             </div>
         </header>
 
-        <main class="container">
+        <main>
             <section class="hero" aria-labelledby="hero-title">
-                <h1 id="hero-title">Дневник тренировок для тренера и клиента</h1>
-                <p>План занятий, результаты и история тренировок в одном месте. Тренер ведёт дневник, а клиент может открыть его и посмотреть свой прогресс.</p>
-                <a class="button" href="#how-it-works">Посмотреть, как это работает</a>
-            </section>
+                <div class="container hero-layout">
+                    <div class="hero-copy">
+                        <h1 id="hero-title">
+                            <span>Тренируйся осознанно.</span>
+                            <em>Отмечай прогресс.</em>
+                            <span>Получай результат.</span>
+                        </h1>
+                        <p>DopaFit — общий дневник тренера и клиента. Планируйте занятия, записывайте упражнения и следите за прогрессом по истории тренировок.</p>
+                        <div class="hero-actions">
+                            <a class="button" href="https://app.dopafit.ru/">Попробовать</a>
+                            <a class="button button-outline" href="#how-it-works">Как это работает</a>
+                        </div>
+                    </div>
 
-            <section id="how-it-works" class="how-it-works" aria-labelledby="how-it-works-title">
-                <h2 id="how-it-works-title">Как это работает</h2>
-                <div class="roles">
-                    <article class="role">
-                        <h3>Тренер</h3>
-                        <p>Готовит тренировку и записывает результаты занятия в общий дневник.</p>
-                    </article>
-                    <article class="role">
-                        <h3>Клиент</h3>
-                        <p>Открывает план, возвращается к прошлым тренировкам и следит за прогрессом.</p>
-                    </article>
+                    <figure class="app-preview">
+                        <div class="preview-phones" aria-hidden="true">
+                            <div class="phone phone-workout">
+                                <b>Тренировка</b>
+                                <small>Сегодня · Верх тела</small>
+                                <ul class="phone-list exercise-list">
+                                    <li><b>Жим лёжа</b><small>4 × 8 · 60 кг</small></li>
+                                    <li><b>Тяга гантели</b><small>3 × 12 · 20 кг</small></li>
+                                    <li><b>Жим гантелей</b><small>3 × 10 · 16 кг</small></li>
+                                    <li><b>Сгибание рук</b><small>3 × 12 · 10 кг</small></li>
+                                </ul>
+                                <span class="phone-progress"></span>
+                            </div>
+
+                            <div class="phone phone-clients">
+                                <b>Клиенты</b>
+                                <small>Журнал тренера</small>
+                                <ul class="phone-list client-list">
+                                    <li><b>Анна</b><small>План на сегодня</small></li>
+                                    <li><b>Максим</b><small>Тренировка записана</small></li>
+                                    <li><b>Ирина</b><small>План на завтра</small></li>
+                                    <li><b>Денис</b><small>Тренировка записана</small></li>
+                                </ul>
+                            </div>
+
+                            <div class="phone phone-progress-screen">
+                                <div class="phone-heading">
+                                    <div><b>Прогресс</b><small>История тренировок</small></div>
+                                    <span class="phone-status"></span>
+                                </div>
+                                <div class="phone-chart">
+                                    <small>Жим лёжа, кг</small>
+                                    <div class="chart-bars">
+                                        <span></span><span></span><span></span><span></span><span></span>
+                                        <span></span><span></span><span></span><span></span><span></span>
+                                    </div>
+                                    <div class="chart-labels"><small>Апр</small><small>Май</small><small>Июн</small></div>
+                                </div>
+                                <div class="phone-stats">
+                                    <div><small>Тренировки</small><strong>12</strong></div>
+                                    <div><small>Вес в жиме</small><strong>60 кг</strong></div>
+                                </div>
+                                <div class="phone-last"><b>Жим лёжа</b><small>4 × 8 · +5 кг</small></div>
+                            </div>
+                        </div>
+                        <figcaption>Пример интерфейса DopaFit</figcaption>
+                    </figure>
                 </div>
             </section>
 
-            <section class="trust" aria-labelledby="trust-title">
-                <h2 id="trust-title">Дневник помогает укрепить доверие к тренеру</h2>
-                <p>Когда тренер сам записывает упражнения, подходы и результаты, клиент может в любой момент открыть историю занятий и увидеть свой прогресс. По записям видно, что тренер помнит детали и учитывает их при подготовке следующей тренировки.</p>
-            </section>
+            <div class="container content">
+                <section id="how-it-works" class="how-it-works" aria-labelledby="how-it-works-title">
+                    <h2 id="how-it-works-title">Как это работает</h2>
+                    <div class="roles">
+                        <article class="role">
+                            <h3>Тренер</h3>
+                            <p>Готовит тренировку и записывает результаты занятия в общий дневник.</p>
+                        </article>
+                        <article class="role">
+                            <h3>Клиент</h3>
+                            <p>Открывает план, возвращается к прошлым тренировкам и следит за прогрессом.</p>
+                        </article>
+                    </div>
+                </section>
 
-            <section class="app-cta" aria-labelledby="app-cta-title">
-                <h2 id="app-cta-title">Начните вести дневник тренировок</h2>
-                <a class="button" href="https://app.dopafit.ru/">Попробовать</a>
-            </section>
+                <section class="trust" aria-labelledby="trust-title">
+                    <h2 id="trust-title">Дневник помогает укрепить доверие к тренеру</h2>
+                    <p>Когда тренер сам записывает упражнения, подходы и результаты, клиент может в любой момент открыть историю занятий и увидеть свой прогресс. По записям видно, что тренер помнит детали и учитывает их при подготовке следующей тренировки.</p>
+                </section>
+
+                <section class="app-cta" aria-labelledby="app-cta-title">
+                    <h2 id="app-cta-title">Начните вести дневник тренировок</h2>
+                    <a class="button" href="https://app.dopafit.ru/">Попробовать</a>
+                </section>
+            </div>
         </main>
     </body>
 </html>
