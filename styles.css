@@ -1,8 +1,18 @@
 :root {
+    --ink: #111214;
+    --orange: #ff7002;
+    --orange-hover: #ff8934;
+    --paper: #fff;
+    --canvas: #f7f7f8;
+    --border: #dedee2;
+    --muted: #4d5058;
+    --muted-on-dark: #d3d4d8;
+    --charcoal: #232427;
+
     color-scheme: light;
     font-family: system-ui, sans-serif;
-    color: #172620;
-    background: #f5f7f2;
+    color: var(--ink);
+    background: var(--canvas);
     line-height: 1.55;
 }
 
@@ -16,7 +26,8 @@ body {
 }
 
 .site-header {
-    border-bottom: 1px solid #d6dfd8;
+    border-bottom: 1px solid var(--border);
+    background: var(--paper);
 }
 
 .header-content {
@@ -24,6 +35,9 @@ body {
 }
 
 .brand {
+    display: inline-block;
+    padding-inline-start: .65rem;
+    border-inline-start: .25rem solid var(--orange);
     font-weight: 750;
 }
 
@@ -31,8 +45,8 @@ body {
     margin-top: 1.5rem;
     padding: clamp(1.5rem, 7vw, 5rem);
     border-radius: 1.5rem;
-    color: #fff;
-    background: #173c30;
+    color: var(--paper);
+    background: var(--ink);
 }
 
 .hero h1 {
@@ -48,7 +62,7 @@ body {
 .hero p {
     max-width: 53ch;
     margin: 1.25rem 0 1.75rem;
-    color: #e2eee5;
+    color: var(--muted-on-dark);
     font-size: 1.125rem;
 }
 
@@ -56,14 +70,14 @@ body {
     display: inline-block;
     padding: .8rem 1.15rem;
     border-radius: .65rem;
-    color: #183123;
-    background: #d7ec98;
+    color: var(--ink);
+    background: var(--orange);
     font-weight: 700;
     text-decoration: none;
 }
 
 .button:hover {
-    background: #e8f5be;
+    background: var(--orange-hover);
 }
 
 a:focus-visible {
@@ -71,12 +85,13 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
-.hero a:focus-visible {
-    outline-color: #fff;
+.hero a:focus-visible,
+.app-cta a:focus-visible {
+    outline-color: var(--paper);
 }
 
 .how-it-works {
-    padding-block: 2.5rem 3.5rem;
+    padding-block: 2.5rem 1.5rem;
     scroll-margin-top: 1rem;
 }
 
@@ -93,9 +108,9 @@ a:focus-visible {
 
 .role {
     padding: 1.25rem;
-    border: 1px solid #d6dfd8;
+    border: 1px solid var(--border);
     border-radius: 1rem;
-    background: #fff;
+    background: var(--paper);
 }
 
 .role h3,
@@ -105,14 +120,34 @@ a:focus-visible {
 
 .role p {
     margin-top: .5rem;
-    color: #43564c;
+    color: var(--muted);
+}
+
+.trust {
+    margin-bottom: 1.5rem;
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border-inline-start: .25rem solid var(--orange);
+    border-radius: 1rem;
+    background: var(--paper);
+}
+
+.trust h2 {
+    margin: 0;
+    line-height: 1.2;
+}
+
+.trust p {
+    max-width: 62ch;
+    margin: .75rem 0 0;
+    color: var(--muted);
 }
 
 .app-cta {
     margin-bottom: 3.5rem;
     padding: clamp(1.25rem, 4vw, 2rem);
     border-radius: 1rem;
-    background: #e6eee6;
+    color: var(--paper);
+    background: var(--charcoal);
 }
 
 .app-cta h2 {
