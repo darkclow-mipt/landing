@@ -9,9 +9,6 @@
     --orange-hover: #ff984f;
     --dark: #100e0d;
     --muted-on-dark: #bcb4ae;
-    --paper: #fff;
-    --ink: #1d1714;
-    --muted: #564d47;
     --header-height: 4.5rem;
     scroll-padding-block-start: calc(var(--header-height) + 1px + 1rem);
 }
@@ -320,15 +317,6 @@ a:focus-visible {
     text-align: center;
 }
 
-.content {
-    padding-top: clamp(2rem, 4vw, 3rem);
-    color-scheme: light;
-    color: var(--ink);
-    display: flow-root;
-}
-
-main { background: #f5f2ee; }
-
 .audience {
     padding-block: clamp(2.75rem, 6vw, 5rem);
     background: #141313;
@@ -427,27 +415,6 @@ main { background: #f5f2ee; }
 .role .button { gap: .35em; margin-top: auto; }
 .role-athlete .button { background: var(--role-accent); }
 .role-athlete .button:hover { background: #68e2b9; }
-
-.trust {
-    padding: clamp(1.2rem, 3vw, 1.8rem);
-    border: 1px solid #e6ddd6;
-    border-radius: 1rem;
-    background: var(--paper);
-}
-
-.trust h2 { margin: 0; line-height: 1.2; }
-
-.trust p {
-    margin: .55rem 0 0;
-    color: var(--muted);
-}
-
-.trust {
-    margin-bottom: 1.5rem;
-    border-inline-start: .25rem solid var(--orange);
-}
-
-.trust p { max-width: 66ch; }
 
 .app-cta {
     padding-block: clamp(3rem, 8vw, 7rem);
