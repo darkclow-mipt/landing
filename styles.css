@@ -143,7 +143,7 @@ a:focus-visible {
 
 .hero h1 {
     margin: 0;
-    font-size: clamp(2.6rem, 4.45vw, 4.3rem);
+    font-size: clamp(2.6rem, 4.85vw, 4.3rem);
     font-weight: 820;
     line-height: 1.04;
     letter-spacing: -.05em;
@@ -169,6 +169,8 @@ a:focus-visible {
     flex-wrap: wrap;
     gap: .75rem;
 }
+
+.hero-actions .button { min-height: 3.5rem; }
 
 .app-preview {
     container-type: inline-size;
@@ -359,11 +361,13 @@ main { background: #f5f2ee; }
 .role-athlete { --role-accent: #38ce9c; }
 
 .role-photo {
+    display: block;
     width: 100%;
     height: auto;
     aspect-ratio: 1.83;
     object-fit: cover;
     object-position: center 42%;
+    mask-image: linear-gradient(#000 60%, #0009);
 }
 
 .role-content {
@@ -400,16 +404,27 @@ main { background: #f5f2ee; }
 .role-features li::before {
     content: "";
     position: absolute;
-    top: .39em;
-    inset-inline-start: .08rem;
-    width: .56em;
-    height: .3em;
-    border-bottom: 2px solid var(--role-accent);
-    border-left: 2px solid var(--role-accent);
+    top: .56em;
+    inset-inline-start: .22em;
+    width: .45em;
+    height: .24em;
+    border-bottom: 1.5px solid var(--role-accent);
+    border-left: 1.5px solid var(--role-accent);
     transform: rotate(-45deg);
 }
 
-.role .button { margin-top: auto; }
+.role-features li::after {
+    content: "";
+    position: absolute;
+    top: .29em;
+    inset-inline-start: 0;
+    width: .92em;
+    height: .92em;
+    border: 1px solid var(--role-accent);
+    border-radius: 50%;
+}
+
+.role .button { gap: .35em; margin-top: auto; }
 .role-athlete .button { background: var(--role-accent); }
 .role-athlete .button:hover { background: #68e2b9; }
 
