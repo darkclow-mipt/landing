@@ -280,7 +280,25 @@
             <section id="pricing" class="pricing" aria-labelledby="pricing-title">
                 <div class="container">
                     <h2 id="pricing-title">Простые и понятные тарифы</h2>
-                    <p class="pricing-intro">Начните бесплатно — потом решите, нужен ли Premium</p>
+                    <p class="pricing-intro">Для самостоятельных тренировок и работы с клиентами</p>
+
+                    <fieldset class="feature-picker pricing-picker">
+                        <legend class="visually-hidden">Для кого показать тарифы</legend>
+                        <div class="feature-choices">
+                            <input class="visually-hidden" type="radio" name="pricing-role" id="pricing-role-client" aria-controls="pricing-client" checked>
+                            <label class="feature-choice feature-choice--athlete" for="pricing-role-client">
+                                <span class="feature-choice-title">Клиент</span>
+                                <span class="feature-choice-topics">Бесплатный план и Premium</span>
+                                <span class="feature-choice-selected" aria-hidden="true">Выбрано</span>
+                            </label>
+                            <input class="visually-hidden" type="radio" name="pricing-role" id="pricing-role-trainer" aria-controls="pricing-trainer">
+                            <label class="feature-choice feature-choice--trainer" for="pricing-role-trainer">
+                                <span class="feature-choice-title">Тренер</span>
+                                <span class="feature-choice-topics">Кабинет тренера</span>
+                                <span class="feature-choice-selected" aria-hidden="true">Выбрано</span>
+                            </label>
+                        </div>
+                    </fieldset>
 
                     <div class="pricing-grid" id="pricing-client">
                         <article class="pricing-card" aria-labelledby="pricing-free-title">
@@ -327,6 +345,12 @@
                             </ul>
                         </article>
                     </div>
+
+                    <article class="pricing-card pricing-trainer" id="pricing-trainer" aria-labelledby="pricing-trainer-title">
+                        <h3 id="pricing-trainer-title">Тарифы для тренеров</h3>
+                        <p>Цены и условия для тренеров уточняются.</p>
+                        <a class="button button-outline" href="https://app.dopafit.ru/">Открыть приложение</a>
+                    </article>
                 </div>
             </section>
 
