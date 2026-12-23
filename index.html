@@ -7,17 +7,21 @@
         <meta name="description" content="DopaFit — совместный дневник тренировок для тренеров и их клиентов.">
         <title>DopaFit — дневник тренировок</title>
         <link rel="stylesheet" href="styles.css">
+        <script src="navigation.js" defer></script>
     </head>
     <body id="top">
         <header class="site-header">
             <div class="container header-content">
                 <a class="brand" href="#top" aria-label="DopaFit, главная"><span class="brand-mark" aria-hidden="true"></span>Dopa<span>Fit</span></a>
-                <nav class="site-nav" aria-label="Навигация по странице">
-                    <a href="#top" aria-current="page">Главная</a>
-                    <a href="#how-it-works">Для кого</a>
-                    <a href="#features">Возможности</a>
-                </nav>
-                <a class="button header-button" href="https://app.dopafit.ru/">Открыть приложение</a>
+                <button class="menu-toggle" type="button" aria-controls="header-links" aria-expanded="false" hidden>Меню</button>
+                <div class="header-links" id="header-links">
+                    <nav class="site-nav" aria-label="Навигация по странице">
+                        <a href="#top" aria-current="page">Главная</a>
+                        <a href="#how-it-works">Для кого</a>
+                        <a href="#features">Возможности</a>
+                    </nav>
+                    <a class="button header-button" href="https://app.dopafit.ru/">Открыть приложение</a>
+                </div>
             </div>
         </header>
 
