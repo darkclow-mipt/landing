@@ -692,6 +692,81 @@ main { background: #f5f2ee; }
     display: block;
 }
 
+.journal {
+    padding-block: clamp(2.75rem, 6vw, 5rem);
+    background: #0e0e0e;
+}
+
+.journal h2 {
+    margin: 0 0 clamp(1.5rem, 4vw, 3rem);
+    font-size: clamp(1.9rem, 4vw, 2.85rem);
+    line-height: 1.15;
+    letter-spacing: -.035em;
+}
+
+.journal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    align-items: start;
+    gap: clamp(1rem, 3vw, 1.75rem);
+}
+
+.journal-card {
+    --journal-accent: var(--orange-hover);
+    border: 1px solid #2e2a28;
+    border-radius: 1.25rem;
+    background: #181818;
+    overflow: hidden;
+}
+
+.journal-card--nutrition { --journal-accent: #45d6a5; }
+.journal-card--measurements { --journal-accent: #83b3ff; }
+
+.journal-cover {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1.95;
+    background: linear-gradient(135deg, #24211f, #191919);
+}
+
+.journal-cover::after {
+    content: "";
+    width: 1.35rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--journal-accent);
+    box-shadow: 0 0 0 .85rem color-mix(in srgb, var(--journal-accent) 15%, transparent);
+}
+
+.journal-card-copy { padding: clamp(1rem, 2.5vw, 1.4rem); }
+
+.journal-category {
+    display: inline-block;
+    padding: .2rem .65rem;
+    border-radius: 2rem;
+    background: #272321;
+    color: var(--journal-accent);
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.journal-card h3 {
+    margin: .65rem 0 0;
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    line-height: 1.25;
+}
+
+.journal-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .3rem .65rem;
+    margin: .85rem 0 0;
+    color: var(--muted-on-dark);
+    font-size: .875rem;
+}
+
+.journal-meta span { padding-inline-start: .65rem; border-inline-start: 1px solid #5b514a; }
+
 @media (max-width: 42rem) {
     .feature-choices, .feature-choices:has(#feature-trainer:checked) {
         grid-template-columns: repeat(2, minmax(0, 1fr));
