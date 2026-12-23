@@ -600,6 +600,18 @@ main { background: #f5f2ee; }
 
 .feature-list summary::-webkit-details-marker { display: none; }
 
+.feature-tag {
+    display: none;
+    margin-inline-start: .4rem;
+    padding: .15rem .5rem;
+    border-radius: 2rem;
+    color: var(--orange-hover);
+    background: #422516;
+    font-size: .75rem;
+}
+
+.feature-list details[open] .feature-tag { display: inline-block; }
+
 .feature-list summary::after {
     content: "";
     flex: none;
@@ -669,6 +681,7 @@ main { background: #f5f2ee; }
     background: var(--orange);
     font-size: .85rem;
     font-weight: 750;
+    text-transform: uppercase;
 }
 
 .feature-list:has(details:nth-child(1)[open]) + .feature-visual .feature-note span:nth-child(1),
