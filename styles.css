@@ -450,14 +450,34 @@ main { background: #f5f2ee; }
 .trust p { max-width: 66ch; }
 
 .app-cta {
-    padding: clamp(1.25rem, 4vw, 2rem);
-    margin-bottom: clamp(2rem, 6vw, 4rem);
-    border-radius: 1rem;
+    padding-block: clamp(3rem, 8vw, 7rem);
     color: #f7f5f2;
-    background: #1c120d;
+    background: radial-gradient(ellipse at 50% 35%, #301c11, var(--dark) 68%);
+    text-align: center;
 }
 
-.app-cta h2 { margin: 0 0 1rem; line-height: 1.2; }
+.app-cta h2 {
+    margin: 0;
+    font-size: clamp(2rem, 4.65vw, 3.4rem);
+    line-height: 1.13;
+    letter-spacing: -.04em;
+}
+
+.app-cta p {
+    margin: 1rem 0 0;
+    color: var(--muted-on-dark);
+    font-size: clamp(1rem, 1.75vw, 1.2rem);
+}
+
+.app-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .75rem;
+    margin-top: 1.65rem;
+}
+
+.app-cta-actions .button { gap: .35em; min-height: 3.5rem; }
 
 .features {
     padding-block: clamp(2.75rem, 6vw, 5rem);
